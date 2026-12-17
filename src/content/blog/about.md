@@ -20,7 +20,7 @@ Quick facts:
 - I'm an advocate for [free and open source software](https://gnu.org/philosophy/shouldbefree.html)
 - I *really* like macOS
 - I am currently working towards my GED
-- I'm below the Vermont poverty threshold 😭
+- I'm below the US poverty threshold 😭
 - Dr. Pepper is the best soda
 
 I don't play many games, but I get heavily invested in the ones I do play:
