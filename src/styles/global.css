@@ -79,8 +79,9 @@ header {
 }
 
 pre {
-	width: 80rem;
-	max-width: calc(100vw - 2rem);
+	width: fit-content;
+	min-width: 100%;
+	max-width: min(80rem, calc(100vw - 2rem));
 	margin-left: 50%;
 	transform: translateX(-50%);
 	padding: 1rem;
@@ -93,4 +94,3 @@ pre {
 pre code {
 	font-size: inherit;
 }
-
