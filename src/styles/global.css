@@ -77,3 +77,16 @@ header {
 	padding-bottom: 0.75rem;
 	border-bottom: 1px solid var(--border);
 }
+
+pre,
+pre code {
+	font-size: 2rem;
+	line-height: 1.5;
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+pre {
+	overflow-x: auto;
+	padding: 1rem;
+}
